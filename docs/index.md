@@ -12,14 +12,15 @@ title: Vue d'ensemble
 
 # Nom du projet
 
+EduGuide
+
 ## Équipe
 
-- **`M1`:** Membre 1 (matricule) #nom-utilisateur
-- **`M2`:** Membre 2 (matricule) #nom-utilisateur
-- **`M3`:** Membre 3 (matricule) #nom-utilisateur  
-- **`M4`:** Membre 4 (matricule) #nom-utilisateur
+- **`M1`:** Franck Martial Nemadeu Ngamako (20260750) #iy31952
 
 ## Description du projet
+
+EduGuide est une plateforme web intelligente conçue spécifiquement pour les étudiants de l'Université de Montréal, visant à transformer le processus souvent complexe et stressant du choix de cours en une expérience éclairée et personnalisée.
 
 ## Échéancier
 
